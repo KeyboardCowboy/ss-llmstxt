@@ -1,0 +1,8 @@
+node_modules/
+.npm-cache/
+
+# Local-only secrets / env files (never commit)
+.dev.vars
+.env
+.env.*
+.claude/settings.local.json
