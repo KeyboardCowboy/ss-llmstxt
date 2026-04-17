@@ -1,0 +1,10 @@
+name = "ss-llmstxt"
+main = "src/index.js"
+compatibility_date = "2024-01-01"
+
+[[env.production.routes]]
+pattern = "goldenhistorytours.com/llms.txt"
+zone_name = "goldenhistorytours.com"
+
+[observability]
+enabled = false

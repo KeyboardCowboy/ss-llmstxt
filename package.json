@@ -1,0 +1,12 @@
+{
+  "name": "ss-llmstxt",
+  "version": "1.0.0",
+  "description": "Serves llms.txt for goldenhistorytours.com",
+  "main": "src/index.js",
+  "scripts": {
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.59.2"
+  }
+}
